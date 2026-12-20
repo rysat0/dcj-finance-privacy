@@ -1,0 +1,185 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<meta name="referrer" content="no-referrer">
+<title>サポート / Support · DCJ Finance</title>
+<style>
+:root {
+  --paper:#faf9f6; --ink:#241f1c; --sub:#625b55; --accent:#830b00;
+  --line:#ded8d1; --well:#eeebe5; --active:white; --panel:#f6eae5;
+}
+@media (prefers-color-scheme:dark) {
+  :root {
+    --paper:#191817; --ink:#fffaf7; --sub:#ccc4bf; --accent:#ffaaa0;
+    --line:#48413e; --well:#292725; --active:#483632; --panel:#322623;
+  }
+}
+* {box-sizing:border-box}
+body {
+  margin:0; color:var(--ink); background:var(--paper); overflow-wrap:anywhere;
+  font:16px/1.8 -apple-system,BlinkMacSystemFont,"Helvetica Neue","Hiragino Sans","Yu Gothic",sans-serif;
+}
+:lang(en) {line-height:1.6}
+#en:target .ja, #en:not(:target) .en {display:none}
+.wrap {width:min(820px,90%); margin:auto}
+header {border-bottom:1px solid var(--line)}
+.bar, .brand, nav, footer, .contact {display:flex; align-items:center}
+.bar, footer, .contact {justify-content:space-between; gap:12px}
+.bar, footer {flex-wrap:wrap; padding:16px 0}
+.brand {gap:8px; font-size:22px; letter-spacing:-.04em; font-weight:700}
+.brand img {display:block; width:72px; height:auto}
+nav {background:var(--well); padding:3px; border-radius:40px}
+nav a {padding:10px 16px; text-decoration:none; color:var(--sub); font:600 14px/24px sans-serif; border-radius:36px}
+#en:target [href="#en"], #en:not(:target) [href="#ja"] {background:var(--active); color:var(--accent); box-shadow:0 1px 5px #21100814}
+a {color:var(--accent); text-underline-offset:.2em; text-decoration-thickness:1px}
+a:focus-visible, summary:focus-visible {outline:3px solid var(--accent); outline-offset:3px}
+h1,h2,p {margin:0}
+h1 {font-size:clamp(34px,5vw,48px); line-height:1.2; letter-spacing:-.04em; margin:clamp(32px,6vw,56px) 0 24px}
+.contact {padding:clamp(20px,4vw,32px); background:var(--panel); border-radius:22px}
+.contact h2 {font-size:16px; font-weight:600}
+.contact svg {flex:none; width:22%; max-width:160px}
+.email {display:inline-block; font-size:clamp(23px,4vw,31px); letter-spacing:-.03em; font-weight:650; margin-bottom:10px}
+p {color:var(--sub)}
+.contact p {font-size:15px}
+.faq {font-size:23px; letter-spacing:-.02em; margin:36px 0 12px}
+details {border-top:1px solid var(--line)}
+summary {
+  display:flex; gap:20px; align-items:center; justify-content:space-between; list-style:none;
+  padding:19px 2px; font-size:17px; line-height:1.55; font-weight:600; cursor:pointer;
+}
+summary::-webkit-details-marker {display:none}
+summary::after {
+  content:""; width:16px; height:16px; flex:none; color:var(--accent);
+  background:linear-gradient(currentColor,currentColor) center/100% 2px no-repeat,
+             linear-gradient(currentColor,currentColor) center/2px 100% no-repeat;
+}
+details[open] summary::after {background-size:100% 2px,0 0}
+summary:hover, details[open] summary {color:var(--accent)}
+details p {margin:0 26px 20px 2px; max-width:70ch}
+strong {color:var(--ink); font-weight:600}
+footer {border-top:1px solid var(--line); padding:26px 0 42px; font-size:14px; color:var(--sub)}
+@media(max-width:600px) {
+  .bar {padding:10px 0; gap:6px}
+  .brand {gap:5px; font-size:18px}
+  .brand img {width:48px}
+  nav a {font-size:13px; padding-inline:10px}
+  .contact svg {display:none}
+  summary {font-size:16px; gap:12px}
+  details p {margin-right:4px}
+}
+</style>
+</head>
+<body id="ja">
+<div id="en">
+<header>
+  <div class="wrap bar">
+    <div class="brand"><img src="data:image/png;base64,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XGqptqIMDnxsTY8wOyts0KoWnsVivGEAutKgZWjd5V/m+bWkLhPu1wKUfM9mBCytbWjKm0tgzcXsBcLJ1DkEJOE6h9evPjeLhLzLsXANIIJfps4hIAnXObxkbiCgtneNBKZjCFyndrSOVV7mkghoDQFJOK21mKyvphGQhNN088nKaw0BSTittZisr6YRkITTdPPJymsNAUk4rbWYrK+mEZCE03TzycprDQFJOK21mKyvphGQhNN088nKaw0BSTittZisr6YRkITTdPPJymsNAUk4rbWYrK+mEZCE03TzycprDQFJOK21mKyvphGQhNN088nKaw0BSTittZisr6YRkITTdPPJymsNAUk4rbWYrK+mEZCE03TzycprDQFJOK21mKyvphGQhNN088nKaw0BSTittZisr6YRkITTdPPJymsNAUk4rbWYrK+mEZCE03TzycprDQFJOK21mKyvphGQhNN088nKaw0BSTittZisr6YRkITTdPPJymsNAUk4rbWYrK+mEZCE03TzycprDQFJOK21mKyvphGwZMbxrzIqfgVb0y/0a6m8lbkcK7XW1uZoM7OeFrTMiWi+JJx2mq8JjWXv40U9o2O0U2lZU4qNjaX/B828l6gDrb99AAAAAElFTkSuQmCC" width="220" height="111" alt="DCJ">Finance</div>
+    <nav aria-label="言語 / Language">
+      <a href="#ja" lang="ja">日本語</a>
+      <a href="#en" lang="en">English</a>
+    </nav>
+  </div>
+</header>
+<main class="wrap">
+  <h1><span class="ja">サポート</span><span class="en" lang="en">Support</span></h1>
+  <section class="contact">
+    <div>
+      <h2 class="ja">株式会社StepAIへのお問い合わせ</h2>
+      <h2 class="en" lang="en">Contact StepAI K.K.</h2>
+      <a class="email" href="mailto:info@stepai.co.jp?subject=DCJ%20Finance%20Support">info@stepai.co.jp</a>
+      <p class="ja">アプリとiOSのバージョンを添えて、お困りの内容をお知らせください。領収書や決済情報、パスワード、認証コードは送らないでください。</p>
+      <p class="en" lang="en">Tell us what happened and include your app and iOS versions. Please leave out receipts, payment details, passwords and verification codes.</p>
+    </div>
+    <svg aria-hidden="true" viewBox="0 0 170 150" fill="none" stroke="#830b00" stroke-width="2.5" stroke-linejoin="round">
+      <g transform="rotate(-8 85 75)">
+        <path d="M24 65 85 17l61 48v65H24z" fill="#d79079"/>
+        <path d="M43 79V14l8 5 9-5 8 5 9-5 8 5 8-5 9 5 8-5 9 5 8-5v65L85 112z" fill="#fffdf9"/>
+        <path d="M58 36h20m-20 13h54M58 62h40" stroke="#bb8272" stroke-linecap="round" stroke-width="4"/>
+        <path d="m24 65 61 43 61-43v65H24z" fill="#ffb7a5"/>
+        <path d="m24 130 52-36q9-6 18 0l52 36z" fill="#ffddce"/>
+      </g>
+    </svg>
+  </section>
+  <section class="ja" lang="ja">
+    <h2 class="faq">よくある質問</h2>
+    <details>
+      <summary>サインインできません</summary>
+      <p><strong>Sign in with Google</strong>をタップし、利用を許可されたDCJのGoogle Workspaceアカウントを選びます。個人のGoogleアカウントが選択されている場合は、会社のアカウントに切り替えてください。</p>
+    </details>
+    <details>
+      <summary>スキャンした領収書が見つかりません</summary>
+      <p>オフラインで撮影した場合は、インターネットに接続してアプリを開いてください。最近のスキャンは撮影順にまとまります。月別の一覧では、領収書に記載された購入日を探してください。</p>
+    </details>
+    <details>
+      <summary>メールで届いた領収書を取り込むには？</summary>
+      <p>領収書一覧の右上にある<strong>…</strong>から<strong>Settings</strong>を開き、<strong>Receipt forwarding</strong>のアドレスをコピーします。サインインに使った会社のメールアドレスから、対象のメールだけを転送してください。本文と添付の画像やPDFを読み取ります。</p>
+    </details>
+    <details>
+      <summary>「Needs review」や「Check duplicate」が表示されます</summary>
+      <p><strong>Needs review</strong>の領収書は原本と照らし合わせ、必要な箇所を修正して<strong>Save</strong>をタップします。<strong>Check duplicate</strong>の場合は2件を比較し、同じ取引なら<strong>Merge Receipts</strong>、別の取引なら<strong>Keep Both</strong>を選びます。</p>
+    </details>
+    <details>
+      <summary>経費を出力するには？</summary>
+      <p>領収書一覧の<strong>…</strong>から<strong>Export receipts</strong>を開き、期間と形式（Excel、CSV、PDF）を選びます。自分の経費をGoogle Sheetsに同期するには、<strong>Settings</strong>の<strong>Google Sheets</strong>で<strong>Connect</strong>をタップします。</p>
+    </details>
+    <details>
+      <summary>削除した領収書を復元できますか？</summary>
+      <p>削除後30日以内なら、領収書一覧の<strong>…</strong>から<strong>Trash</strong>を開き、領収書を選んで<strong>Restore</strong>をタップします。完全に削除した領収書は復元できません。</p>
+    </details>
+    <details>
+      <summary>AI処理への同意を撤回するには？</summary>
+      <p>領収書一覧の<strong>…</strong>から<strong>Settings</strong>を開き、<strong>Withdraw AI consent</strong>を選んで確認します。AI処理が停止し、サインアウトします。アプリを再び使うには、AI処理への同意が必要です。</p>
+    </details>
+    <details>
+      <summary>アカウントを削除するとどうなりますか？</summary>
+      <p><strong>Settings</strong>で<strong>Delete account</strong>を選び、<strong>Delete permanently</strong>で確定します。すべての端末からアクセスできなくなり、メールの取り込みと同期が停止します。この端末の未送信のスキャンも削除されます。</p>
+      <p>DCJは会計処理のため、提出済みの経費データ、領収書、氏名を保管します。Googleアカウントと作成済みのスプレッドシートはそのまま残ります。</p>
+    </details>
+  </section>
+  <section class="en" lang="en">
+    <h2 class="faq">Frequently asked questions</h2>
+    <details>
+      <summary>Why can’t I sign in?</summary>
+      <p>Tap <strong>Sign in with Google</strong> and select your authorized DCJ Google Workspace account. If Google selected a personal account, switch to your work account.</p>
+    </details>
+    <details>
+      <summary>Where is the receipt I just scanned?</summary>
+      <p>If you scanned offline, reconnect and open the app so the scan can upload. Recent scans are grouped by capture time. In the monthly list, look under the purchase date printed on the receipt.</p>
+    </details>
+    <details>
+      <summary>How do I forward an email receipt?</summary>
+      <p>From the receipt list, tap <strong>…</strong> in the top right and open <strong>Settings</strong>. Copy the address under <strong>Receipt forwarding</strong>. Forward the message from the work email you use to sign in. Finance reads the forwarded message and any supported images or PDFs attached to it.</p>
+    </details>
+    <details>
+      <summary>What do “Needs review” and “Check duplicate” mean?</summary>
+      <p>For <strong>Needs review</strong>, check the details against the receipt, correct any errors and tap <strong>Save</strong>. For <strong>Check duplicate</strong>, compare the two receipts. Choose <strong>Merge Receipts</strong> for the same transaction or <strong>Keep Both</strong> for separate purchases.</p>
+    </details>
+    <details>
+      <summary>How do I export my expenses?</summary>
+      <p>In the receipt list, tap <strong>…</strong> and select <strong>Export receipts</strong>. Choose a date range and Excel, CSV or PDF. To sync your own expenses to Google Sheets, open <strong>Settings</strong> and tap <strong>Connect</strong> next to <strong>Google Sheets</strong>.</p>
+    </details>
+    <details>
+      <summary>Can I restore a deleted receipt?</summary>
+      <p>Within 30 days of deletion, tap <strong>…</strong> in the receipt list, open <strong>Trash</strong>, select the receipt and tap <strong>Restore</strong>. Permanently deleted receipts cannot be restored.</p>
+    </details>
+    <details>
+      <summary>How do I withdraw consent to AI processing?</summary>
+      <p>From the receipt list, tap <strong>…</strong>, open <strong>Settings</strong>, select <strong>Withdraw AI consent</strong> and confirm. This stops AI processing and signs you out. You’ll need to consent again to use the app.</p>
+    </details>
+    <details>
+      <summary>What happens if I delete my account?</summary>
+      <p>In <strong>Settings</strong>, choose <strong>Delete account</strong> and confirm with <strong>Delete permanently</strong>. You lose access on all devices. Email imports and Sheets sync stop, and unsent scans on this device are deleted.</p>
+      <p>DCJ keeps your submitted expenses, receipts and name for accounting. Your Google account and existing spreadsheets are unchanged.</p>
+    </details>
+  </section>
+</main>
+<footer class="wrap">
+  <span>DCJ Finance · StepAI K.K.</span>
+  <a href="../"><span class="ja">プライバシーポリシー</span><span class="en" lang="en">Privacy Policy</span></a>
+</footer>
+</div>
+</body>
+</html>
